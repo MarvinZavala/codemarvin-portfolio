@@ -1,0 +1,177 @@
+{
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "services": "Services",
+    "skills": "Skills",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "home": {
+    "title": "Portfolio",
+    "subtitle": "Welcome to my portfolio",
+    "description": "I'm a developer passionate about creating amazing digital experiences."
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Marvin Zavala",
+    "title": "Full-Stack Developer & Digital Solutions Architect",
+    "subtitle": "Building the future of web applications with React & Next.js",
+    "description": "Young innovator with 2 years creating digital solutions for agencies, fintechs, and local businesses. Specializing in React ecosystems with expertise in modern web technologies.",
+    "cta": {
+      "primary": "View My Work",
+      "secondary": "Get In Touch"
+    }
+  },
+  "skills": {
+    "title": "Skills & Technologies",
+    "subtitle": "Technologies I work with to build amazing digital experiences",
+    "categories": {
+      "frontend": "Frontend Development",
+      "backend": "Backend Development",
+      "mobile": "Mobile Development",
+      "tools": "Development Tools",
+      "ai": "AI & Machine Learning",
+      "payments": "Payments & Fintech"
+    },
+    "stats": {
+      "projects": "Projects Completed",
+      "technologies": "Technologies",
+      "mobileApps": "Mobile Apps",
+      "satisfaction": "Client Satisfaction"
+    }
+  },
+  "projects": {
+    "title": "Featured Projects",
+    "subtitle": "Explore my latest work and digital solutions",
+    "description": "Portfolio showcasing 13 projects including SaaS platforms, fintech solutions, mobile apps, and web applications built with React, Next.js, TypeScript, and modern technologies.",
+    "featured": "Featured Projects",
+    "all": "All Projects",
+    "viewProject": "View Project",
+    "viewAllProjects": "View All Projects",
+    "technologies": "Technologies",
+    "liveDemo": "Live Demo",
+    "code": "Code",
+    "sourceCode": "Source Code",
+    "projectInfo": "Project Info",
+    "status": "Status",
+    "date": "Date",
+    "category": "Category",
+    "aboutProject": "About This Project",
+    "keyFeatures": "Key Features",
+    "challengesSolutions": "Challenges & Solutions",
+    "challenges": "Challenges",
+    "solutions": "Solutions",
+    "projectGallery": "Project Gallery",
+    "backToProjects": "Back to Projects",
+    "relatedProjects": "Related Projects",
+    "readMore": "Read More",
+    "more": "more",
+    "imagePreview": "Project Preview",
+    "awardWinning": "Award Winning",
+    "stats": {
+      "totalProjects": "Total Projects",
+      "technologies": "Technologies",
+      "mobileApps": "Mobile Apps",
+      "completion": "Completion Rate"
+    },
+    "allCategories": "All Categories",
+    "allTechnologies": "All Technologies",
+    "noProjectsFound": "No Projects Found",
+    "tryDifferentFilters": "Try adjusting your filters to see more projects",
+    "clearFilters": "Clear Filters",
+    "backToHome": "Back to Home",
+    "projects": "projects"
+  },
+  "about": {
+    "title": "About Me",
+    "description": "Learn more about me and my experience",
+    "introduction": "Hey! I'm an 18-year-old developer from Oakland who's been building stuff on the web for the past 2 years. I've worked on 13+ projects ranging from SaaS platforms to mobile apps, and honestly, I love every part of the process - from figuring out what to build to watching people actually use it.",
+    "experience": "Experience",
+    "education": "Education",
+    "interests": "Interests",
+    "stats": {
+      "projects": "13+",
+      "projectsLabel": "Projects Built",
+      "years": "2+",
+      "yearsLabel": "Years Coding",
+      "technologies": "15+",
+      "technologiesLabel": "Technologies",
+      "clients": "Happy Clients",
+      "clientsCount": "Multiple"
+    },
+    "journey": {
+      "title": "My Journey",
+      "description": "Started coding at 16 and haven't stopped since. I've built everything from fintech platforms to hackathon-winning mobile apps. What drives me is creating tools that actually solve real problems for real people - whether that's helping local businesses manage their operations or connecting Oakland residents with essential services."
+    },
+    "achievements": {
+      "title": "Achievements",
+      "hackathon": {
+        "badge": "1st Place Winner",
+        "name": "Hackthetown 2025",
+        "organizer": "Organized by Hack the Hood",
+        "location": "California",
+        "project": "Oasis Oakland",
+        "description": "Built a community-focused mobile app connecting low-income Oakland residents with essential services: healthcare, food assistance, literacy programs, and insurance resources.",
+        "impact": "Social Impact Award",
+        "category": "Community Services"
+      }
+    }
+  },
+  "contact": {
+    "title": "Let's Work Together",
+    "description": "Get in touch with me",
+    "subtitle": "Have a project in mind? Let's discuss how we can bring it to life.",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message",
+      "send": "Send Message",
+      "sending": "Sending...",
+      "success": "Message sent successfully!",
+      "error": "Error sending message. Please try again."
+    },
+    "info": {
+      "email": "Email",
+      "location": "Location",
+      "phone": "Phone",
+      "social": "Follow Me"
+    }
+  },
+  "services": {
+    "title": "What I Can Build For You",
+    "subtitle": "From concept to deployment, I deliver complete digital solutions that drive real business results",
+    "cta": {
+      "getQuote": "Get Quote",
+      "consultation": "Schedule Free Consultation",
+      "quickEmail": "Quick Email"
+    },
+    "features": {
+      "whatsIncluded": "What's Included",
+      "technologiesUsed": "Technologies Used",
+      "recentExamples": "Recent Examples"
+    },
+    "trust": {
+      "satisfaction": "100% Satisfaction Guarantee",
+      "responseTime": "24h Response Time",
+      "nda": "NDA Available"
+    },
+    "finalCta": {
+      "title": "Ready to Start Your Project?",
+      "description": "Let's discuss your requirements and create something amazing together. Free consultation to understand your needs."
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Try Again",
+    "readMore": "Read More",
+    "showLess": "Show Less",
+    "next": "Next",
+    "previous": "Previous",
+    "close": "Close",
+    "open": "Open",
+    "skipToContent": "Skip to main content"
+  }
+}

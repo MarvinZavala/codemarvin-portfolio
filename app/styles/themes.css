@@ -1,0 +1,167 @@
+/* LUXURY TECH THEME SYSTEM - EASY SWITCHING */
+
+:root {
+  /* === PRIMARY LUXURY PALETTE === */
+  --primary-50: #f0f4ff;
+  --primary-100: #e0e9ff;
+  --primary-200: #c7d9ff;
+  --primary-300: #9fbeff;
+  --primary-400: #719bff;
+  --primary-500: #4f79ff;
+  --primary-600: #3b5eff;
+  --primary-700: #2948ff;
+  --primary-800: #1e3bdf;
+  --primary-900: #1f35b3;
+
+  /* === ACCENT LUXURY PALETTE === */
+  --accent-50: #fdf4ff;
+  --accent-100: #fae8ff;
+  --accent-200: #f5d0fe;
+  --accent-300: #f0abfc;
+  --accent-400: #e879f9;
+  --accent-500: #d946ef;
+  --accent-600: #c026d3;
+  --accent-700: #a21caf;
+  --accent-800: #86198f;
+  --accent-900: #701a75;
+
+  /* === NEUTRAL LUXURY PALETTE === */
+  --neutral-0: #ffffff;
+  --neutral-50: #fafafa;
+  --neutral-100: #f4f4f5;
+  --neutral-200: #e4e4e7;
+  --neutral-300: #d4d4d8;
+  --neutral-400: #a1a1aa;
+  --neutral-500: #71717a;
+  --neutral-600: #52525b;
+  --neutral-700: #3f3f46;
+  --neutral-800: #27272a;
+  --neutral-900: #18181b;
+  --neutral-950: #09090b;
+
+  /* === SUCCESS/ERROR COLORS === */
+  --success: #10b981;
+  --success-light: #d1fae5;
+  --error: #ef4444;
+  --error-light: #fee2e2;
+  --warning: #f59e0b;
+  --warning-light: #fef3c7;
+
+  /* === GRADIENT DEFINITIONS === */
+  --gradient-primary: linear-gradient(135deg, var(--primary-600), var(--primary-800));
+  --gradient-accent: linear-gradient(135deg, var(--accent-600), var(--accent-800));
+  --gradient-hero: linear-gradient(135deg, var(--primary-600), var(--accent-600), var(--primary-800));
+  --gradient-subtle: linear-gradient(135deg, var(--neutral-50), var(--neutral-100));
+  
+  /* === GLASSMORPHISM EFFECTS === */
+  --glass-bg: rgba(255, 255, 255, 0.1);
+  --glass-border: rgba(255, 255, 255, 0.2);
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+
+  /* === SHADOW SYSTEM === */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+  --shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  --shadow-luxury: 0 25px 50px -12px rgba(79, 121, 255, 0.25);
+
+  /* === ANIMATION TIMINGS === */
+  --timing-fast: 0.15s;
+  --timing-normal: 0.3s;
+  --timing-slow: 0.5s;
+  --easing: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* === CUSTOM ANIMATIONS === */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(79, 121, 255, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(79, 121, 255, 0.8);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 20s linear infinite;
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* === DARK MODE OVERRIDES === */
+.dark {
+  --glass-bg: rgba(0, 0, 0, 0.3);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+/* === ALTERNATIVE THEMES (EASY SWITCHING) === */
+
+/* CYBERPUNK THEME */
+.theme-cyberpunk {
+  --primary-600: #00ff88;
+  --primary-700: #00cc6a;
+  --primary-800: #00b359;
+  --accent-600: #ff0080;
+  --accent-700: #cc0066;
+  --accent-800: #99004d;
+  --gradient-hero: linear-gradient(135deg, #00ff88, #ff0080, #8000ff);
+}
+
+/* OCEAN THEME */
+.theme-ocean {
+  --primary-600: #0891b2;
+  --primary-700: #0e7490;
+  --primary-800: #155e75;
+  --accent-600: #059669;
+  --accent-700: #047857;
+  --accent-800: #065f46;
+  --gradient-hero: linear-gradient(135deg, #0891b2, #059669, #1e40af);
+}
+
+/* SUNSET THEME */
+.theme-sunset {
+  --primary-600: #ea580c;
+  --primary-700: #c2410c;
+  --primary-800: #9a3412;
+  --accent-600: #dc2626;
+  --accent-700: #b91c1c;
+  --accent-800: #991b1b;
+  --gradient-hero: linear-gradient(135deg, #ea580c, #dc2626, #7c2d12);
+}
+
+/* LUXURY PURPLE */
+.theme-luxury {
+  --primary-600: #7c3aed;
+  --primary-700: #6d28d9;
+  --primary-800: #5b21b6;
+  --accent-600: #ec4899;
+  --accent-700: #db2777;
+  --accent-800: #be185d;
+  --gradient-hero: linear-gradient(135deg, #7c3aed, #ec4899, #4c1d95);
+}

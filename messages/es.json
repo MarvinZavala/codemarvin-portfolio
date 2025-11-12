@@ -1,0 +1,177 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "projects": "Proyectos",
+    "services": "Servicios",
+    "skills": "Habilidades",
+    "about": "Acerca de",
+    "contact": "Contacto"
+  },
+  "home": {
+    "title": "Portfolio",
+    "subtitle": "Bienvenido a mi portfolio",
+    "description": "Soy un desarrollador apasionado por crear experiencias digitales increíbles."
+  },
+  "hero": {
+    "greeting": "Hola, soy",
+    "name": "Marvin Zavala",
+    "title": "Desarrollador Full-Stack y Arquitecto de Soluciones Digitales",
+    "subtitle": "Construyendo el futuro de aplicaciones web con React y Next.js",
+    "description": "Joven innovador con 2 años creando soluciones digitales para agencias, fintechs y negocios locales. Especializado en ecosistemas React con experiencia en tecnologías web modernas.",
+    "cta": {
+      "primary": "Ver Mi Trabajo",
+      "secondary": "Contactar"
+    }
+  },
+  "skills": {
+    "title": "Habilidades y Tecnologías",
+    "subtitle": "Tecnologías que uso para crear experiencias digitales increíbles",
+    "categories": {
+      "frontend": "Desarrollo Frontend",
+      "backend": "Desarrollo Backend",
+      "mobile": "Desarrollo Móvil",
+      "tools": "Herramientas de Desarrollo",
+      "ai": "IA y Machine Learning",
+      "payments": "Pagos y Fintech"
+    },
+    "stats": {
+      "projects": "Proyectos Completados",
+      "technologies": "Tecnologías",
+      "mobileApps": "Apps Móviles",
+      "satisfaction": "Satisfacción del Cliente"
+    }
+  },
+  "projects": {
+    "title": "Proyectos Destacados",
+    "subtitle": "Explora mi trabajo más reciente y soluciones digitales",
+    "description": "Portfolio mostrando 13 proyectos incluyendo plataformas SaaS, soluciones fintech, apps móviles y aplicaciones web construidas con React, Next.js, TypeScript y tecnologías modernas.",
+    "featured": "Proyectos Destacados",
+    "all": "Todos los Proyectos",
+    "viewProject": "Ver Proyecto",
+    "viewAllProjects": "Ver Todos los Proyectos",
+    "technologies": "Tecnologías",
+    "liveDemo": "Demo en Vivo",
+    "code": "Código",
+    "sourceCode": "Código Fuente",
+    "projectInfo": "Información del Proyecto",
+    "status": "Estado",
+    "date": "Fecha",
+    "category": "Categoría",
+    "aboutProject": "Acerca de Este Proyecto",
+    "keyFeatures": "Características Principales",
+    "challengesSolutions": "Desafíos y Soluciones",
+    "challenges": "Desafíos",
+    "solutions": "Soluciones",
+    "projectGallery": "Galería del Proyecto",
+    "backToProjects": "Volver a Proyectos",
+    "relatedProjects": "Proyectos Relacionados",
+    "readMore": "Leer Más",
+    "more": "más",
+    "imagePreview": "Vista Previa del Proyecto",
+    "awardWinning": "Proyecto Premiado",
+    "stats": {
+      "totalProjects": "Proyectos Totales",
+      "technologies": "Tecnologías",
+      "mobileApps": "Apps Móviles",
+      "completion": "Tasa de Completitud"
+    },
+    "allCategories": "Todas las Categorías",
+    "allTechnologies": "Todas las Tecnologías",
+    "noProjectsFound": "No se Encontraron Proyectos",
+    "tryDifferentFilters": "Intenta ajustar tus filtros para ver más proyectos",
+    "clearFilters": "Limpiar Filtros",
+    "backToHome": "Volver al Inicio",
+    "projects": "proyectos"
+  },
+  "about": {
+    "title": "Acerca de Mí",
+    "description": "Conoce más sobre mí y mi experiencia",
+    "introduction": "¡Hola! Soy un desarrollador de 18 años de Oakland que ha estado construyendo cosas en la web durante los últimos 2 años. He trabajado en más de 13 proyectos que van desde plataformas SaaS hasta apps móviles, y honestamente, amo cada parte del proceso - desde descubrir qué construir hasta ver a la gente realmente usándolo.",
+    "experience": "Experiencia",
+    "education": "Educación",
+    "interests": "Intereses",
+    "stats": {
+      "projects": "13+",
+      "projectsLabel": "Proyectos Construidos",
+      "years": "2+",
+      "yearsLabel": "Años Programando",
+      "technologies": "15+",
+      "technologiesLabel": "Tecnologías",
+      "clients": "Clientes Felices",
+      "clientsCount": "Múltiples"
+    },
+    "journey": {
+      "title": "Mi Trayectoria",
+      "description": "Empecé a programar a los 16 y no he parado desde entonces. He construido de todo, desde plataformas fintech hasta apps móviles ganadoras de hackathons. Lo que me motiva es crear herramientas que realmente resuelvan problemas reales para personas reales - ya sea ayudando a negocios locales a gestionar sus operaciones o conectando a residentes de Oakland con servicios esenciales."
+    },
+    "achievements": {
+      "title": "Logros",
+      "hackathon": {
+        "badge": "Ganador 1er Lugar",
+        "name": "Hackthetown 2025",
+        "organizer": "Organizado por Hack the Hood",
+        "location": "California",
+        "project": "Oasis Oakland",
+        "description": "Construí una app móvil enfocada en la comunidad que conecta a residentes de Oakland de bajos recursos con servicios esenciales: salud, asistencia alimentaria, programas de alfabetización y recursos de seguro.",
+        "impact": "Premio Impacto Social",
+        "category": "Servicios Comunitarios"
+      }
+    }
+  },
+  "contact": {
+    "title": "Trabajemos Juntos",
+    "description": "Ponte en contacto conmigo",
+    "subtitle": "¿Tienes un proyecto en mente? Hablemos sobre cómo podemos hacerlo realidad.",
+    "form": {
+      "name": "Nombre",
+      "email": "Correo Electrónico",
+      "subject": "Asunto",
+      "message": "Mensaje",
+      "send": "Enviar Mensaje",
+      "sending": "Enviando...",
+      "success": "¡Mensaje enviado con éxito!",
+      "error": "Error al enviar el mensaje. Por favor, inténtalo de nuevo."
+    },
+    "info": {
+      "email": "Correo Electrónico",
+      "location": "Ubicación",
+      "phone": "Teléfono",
+      "social": "Sígueme"
+    }
+  },
+  "services": {
+    "title": "Lo Que Puedo Construir Para Ti",
+    "subtitle": "Desde el concepto hasta el despliegue, entrego soluciones digitales completas que generan resultados reales",
+    "cta": {
+      "getQuote": "Solicitar Cotización",
+      "consultation": "Agendar Consulta Gratuita",
+      "quickEmail": "Email Rápido"
+    },
+    "features": {
+      "whatsIncluded": "Qué Incluye",
+      "technologiesUsed": "Tecnologías Utilizadas",
+      "recentExamples": "Ejemplos Recientes"
+    },
+    "trust": {
+      "satisfaction": "100% Garantía de Satisfacción",
+      "responseTime": "Respuesta en 24h",
+      "nda": "NDA Disponible"
+    },
+    "finalCta": {
+      "title": "¿Listo para Comenzar tu Proyecto?",
+      "description": "Hablemos sobre tus requerimientos y creemos algo increíble juntos. Consulta gratuita para entender tus necesidades."
+    }
+  },
+  "common": {
+    "loading": "Cargando...",
+    "error": "Algo salió mal",
+    "retry": "Intentar de Nuevo",
+    "readMore": "Leer Más",
+    "showLess": "Mostrar Menos",
+    "next": "Siguiente",
+    "previous": "Anterior",
+    "close": "Cerrar",
+    "open": "Abrir",
+    "skipToContent": "Saltar al contenido principal"
+  }
+}
